@@ -1,27 +1,192 @@
-# 💫 About Me:
-A passionate Web Developer, Python Programmer, and UI/UX Enthusiast from Punjab, India.<br><br>I specialize in building modern, responsive, and user-friendly web applications using technologies like JavaScript, React, Flask, and Tailwind CSS. I enjoy transforming complex problems into simple, elegant solutions with a strong focus on design and usability.<br><br>💻 Currently exploring: Full Stack Development, AI integration, and scalable web systems<br>🚀 Projects: Resume Builder, Personal Finance Management System, AI-based solutions<br>🛠 Tech Stack: Python, JavaScript, React, MongoDB, MySQL, Firebase, Git & GitHub<br>📈 Interests: Clean UI design, performance optimization, and real-world problem solving<br><br>I’m always open to collaboration, freelance opportunities, and innovative projects.
+# Prabhjot Singh — GitHub Profile README
 
+<div align="center">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prabhjotsingh89) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:psprabhjotsinhg89@gmail.com) 
+# PRABHJOT SINGH
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Prabhjxtsingh&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Prabhjxtsingh&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Prabhjxtsingh&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+**Software Engineer · AI/ML Enthusiast · Full-Stack Developer**
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Prabhjxtsingh&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+Building intelligent applications, exploring machine learning, and turning ideas into practical software.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://prabhjxtsingh.github.io/Portfolio2025/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/prabhjotsingh89)
+[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/Prabhjxtsingh)
+[![Email](https://img.shields.io/badge/EMAIL-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:psprabhjotsingh89@gmail.com)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Prabhjxtsingh&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Prabhjxtsingh&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 01 — WHOAMI
+
+```python
+class PrabhjotSingh:
+
+    def __init__(self):
+        self.name = "Prabhjot Singh"
+        self.location = "Mohali, Punjab, India"
+        self.education = "B.E. CSE (Hons.) - AI & ML"
+        self.university = "Chandigarh University"
+
+        self.interests = [
+            "Software Engineering",
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Full Stack Development",
+            "Data Structures & Algorithms"
+        ]
+
+        self.currently_learning = [
+            "Deep Learning",
+            "Advanced React & Node.js",
+            "PyTorch",
+            "System Design"
+        ]
+
+    def say_hi(self):
+        print("Building, learning, and innovating.")
+
+me = PrabhjotSingh()
+me.say_hi()
+```
+
+I'm a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning. I enjoy developing full-stack applications, experimenting with intelligent systems, and solving real-world problems through technology.
+
+My focus is on writing efficient code, understanding how things work under the hood, and continuously improving my software development skills.
+
+---
+
+## 02 — TECHNICAL ECOSYSTEM
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=ED8B00)
+![SQL](https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=mysql&logoColor=4479A1)
+![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=1572B6)
+
+**Frontend & Backend**
+
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Express](https://img.shields.io/badge/Express.js-0d1117?style=flat-square&logo=express&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![REST API](https://img.shields.io/badge/REST_APIs-0d1117?style=flat-square&logo=fastapi&logoColor=009688)
+
+**AI / Machine Learning**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=flat-square&logo=tensorflow&logoColor=FF6F00)
+![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-0d1117?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=flat-square&logo=pandas&logoColor=150458)
+![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=flat-square&logo=numpy&logoColor=013243)
+![Keras](https://img.shields.io/badge/Keras-0d1117?style=flat-square&logo=keras&logoColor=D00000)
+
+**Databases & Tools**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=flat-square&logo=mysql&logoColor=4479A1)
+![Redis](https://img.shields.io/badge/Redis-0d1117?style=flat-square&logo=redis&logoColor=DC382D)
+![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED)
+![Postman](https://img.shields.io/badge/Postman-0d1117?style=flat-square&logo=postman&logoColor=FF6C37)
+
+---
+
+## 03 — SELECTED PROJECTS
+
+A collection of projects exploring software engineering, AI, machine learning, and full-stack development.
+
+| Project | Description | Technologies |
+|---|---|---|
+| **DEFLECTOR** | AI-powered deepfake detection and defense system | CNN, ViT, Python |
+| **DyslexiaSense AI** | AI-assisted dyslexia assessment platform | React, Spring Boot, Redis, ML |
+| **TaskFlow** | Full-stack task management application | React, Node.js, MySQL |
+| **AI-Guided Drug Discovery** | Exploring generative AI for drug discovery | Python, Generative AI |
+| **CV Builder** | Dynamic resume generation platform | Flask, Tailwind CSS |
+| **PFMS** | Personal finance management system | Web Technologies, Database |
+| **Spotify Clone** | Music streaming interface implementation | HTML, CSS, JavaScript |
+
+Explore more projects:
+
+[![Repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prabhjxtsingh?tab=repositories)
+
+---
+
+## 04 — GITHUB TELEMETRY
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Prabhjxtsingh&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prabhjxtsingh&layout=compact&hide_border=true&theme=transparent" />
+
+<img width="97%" src="https://github-readme-streak-stats.herokuapp.com/?user=Prabhjxtsingh&theme=transparent&hide_border=true" />
+
+<img width="97%" src="https://github-readme-activity-graph.vercel.app/graph?username=Prabhjxtsingh&theme=github-compact&hide_border=true&area=true" />
+
+</div>
+
+---
+
+## 05 — THE JOURNEY
+
+```text
+2023 – Present
+│
+├── Computer Science & Engineering
+│   └── Artificial Intelligence & Machine Learning
+│
+├── Software Development
+│   ├── Frontend & Backend Development
+│   ├── Database Management
+│   └── REST API Development
+│
+├── Artificial Intelligence
+│   ├── Machine Learning
+│   ├── Deep Learning
+│   └── Generative AI
+│
+└── Community & Collaboration
+    └── CodeChef Chandigarh University
+        └── Vice President
+```
+
+---
+
+## 06 — CURRENT STATUS
+
+```yaml
+status: Building & Learning
+focus:
+  - Software Engineering
+  - Full Stack Development
+  - Artificial Intelligence & ML
+  - Data Structures & Algorithms
+
+open_to:
+  - Software Engineering Internships
+  - AI/ML Internships
+  - Full Stack Development Opportunities
+
+mindset: "Learn. Build. Improve. Repeat."
+```
+
+---
+
+<div align="center">
+
+### LET'S BUILD SOMETHING MEANINGFUL.
+
+I'm always interested in interesting projects, new technologies, and opportunities to collaborate.
+
+**Thanks for visiting my profile!**
+
+![Profile Views](https://komarev.com/ghpvc/?username=Prabhjxtsingh&style=flat-square&color=0d1117&label=PROFILE+VIEWS)
+
+<sub>Designed & maintained by Prabhjot Singh</sub>
+
+</div>
